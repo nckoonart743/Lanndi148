@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verdant — Crypto AML Screening &amp; Wallet Risk Intelligence</title>
+<meta name="description" content="Verdant screens crypto wallets against sanctions lists, darknet exposure, mixer usage and high-risk counterparties. Connect a wallet and get a clear risk report in seconds.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B3D2E'/%3E%3Cpath d='M9 17l5 5 9-11' stroke='%23E9F5EE' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Verdant home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M9 17l5 5 9-11" stroke="#E9F5EE" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand-name">Verdant</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#how-it-works">How it works</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost header-login" type="button">Sign in</button>
+      <button class="btn btn-primary btn-sm" type="button" data-connect>Connect wallet</button>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" id="navToggle"><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav" hidden>
+    <a href="#how-it-works">How it works</a>
+    <a href="#coverage">Coverage</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <button class="btn btn-primary btn-block" type="button" data-connect>Connect wallet</button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Real-time wallet risk intelligence</p>
+        <h1>Know who you are <em>transacting with</em> before you send a single satoshi.</h1>
+        <p class="lede">Verdant screens any crypto wallet against sanctions lists, darknet markets, mixers and high-risk counterparties. Connect your wallet and get a clear, audit-ready risk report in seconds.</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary btn-lg" type="button" data-connect>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 012-2h12a2 2 0 012 2v1h1a1 1 0 011 1v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7zm14 5a1 1 0 100 2 1 1 0 000-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            Connect wallet
+          </button>
+          <a class="btn btn-outline btn-lg" href="#how-it-works">See how it works</a>
+        </div>
+        <ul class="hero-proof" aria-label="Trust signals">
+          <li><strong>180+</strong> chains and networks</li>
+          <li><strong>4.2B</strong> addresses indexed</li>
+          <li><strong>&lt;3s</strong> average screening time</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="report-card">
+          <div class="report-head">
+            <div>
+              <p class="report-label">Wallet risk report</p>
+              <p class="report-addr">0x7a3f…c92e</p>
+            </div>
+            <span class="badge badge-low">Low risk</span>
+          </div>
+          <div class="report-score">
+            <div class="score-ring"><span>12</span><small>/100</small></div>
+            <div class="score-meta">
+              <p>Risk score</p>
+              <div class="meter"><span style="width:12%"></span></div>
+              <p class="muted">Clean history across 6 sources</p>
+            </div>
+          </div>
+          <ul class="report-checks">
+            <li><span class="ok">✓</span> Sanctions &amp; watchlists <b>Clear</b></li>
+            <li><span class="ok">✓</span> Darknet market exposure <b>None</b></li>
+            <li><span class="ok">✓</span> Mixer / tumbler usage <b>None</b></li>
+            <li><span class="warn">!</span> High-risk counterparty <b>1 hop</b></li>
+          </ul>
+          <div class="report-foot">
+            <span>Report ID VRD-8841-2K</span>
+            <span>Signed &amp; timestamped</span>
+          </div>
+        </div>
+        <div class="float-chip chip-a"><span class="chip-dot"></span>Sanctions list: clear</div>
+        <div class="float-chip chip-b"><span class="chip-dot"></span>Chainalysis-style heuristics</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGO STRIP -->
+  <section class="strip" aria-label="Trusted by">
+    <div class="container strip-inner">
+      <p class="strip-label">Trusted by compliance teams at</p>
+      <div class="strip-logos">
+        <span>Meridian Capital</span>
+        <span>Northgate OTC</span>
+        <span>Halcyon Pay</span>
+        <span>Ardent Custody</span>
+        <span>Kestrel Exchange</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2>Three steps from wallet to <em>audit-ready report</em>.</h2>
+        <p class="section-sub">No forms, no seed phrases, no custody. Verdant only ever reads your public address.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">01</span>
+          <h3>Connect your wallet</h3>
+          <p>Use MetaMask, Coinbase Wallet, Phantom, Rabby, Trust Wallet or any injected browser wallet. We never ask for private keys or seed phrases.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">02</span>
+          <h3>We screen the address</h3>
+          <p>Your public address is checked against sanctions lists, darknet exposure, mixer usage, scam databases and risky counterparties across 180+ networks.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">03</span>
+          <h3>Get a clear verdict</h3>
+          <p>Receive a 0–100 risk score, plain-language findings and a signed, timestamped report you can attach to any compliance file.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section section-tint" id="features">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">What you get</p>
+        <h2>Built for teams that <em>cannot afford</em> a bad counterparty.</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.4-3 8.3-7 10-4-1.7-7-5.6-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Sanctions &amp; watchlist screening</h3>
+          <p>OFAC, EU, UN and UK consolidated lists, refreshed continuously and matched against every address you screen.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+          <h3>Exposure tracing</h3>
+          <p>See direct and indirect exposure to mixers, bridges, darknet markets and known scam clusters, up to six hops deep.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M8 15l3-4 3 3 4-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Risk scoring that explains itself</h3>
+          <p>Every score comes with the findings behind it, so analysts and auditors can see exactly why a wallet was flagged.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7a2 2 0 01-2-2V5a2 2 0 012-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 12h6M9 16h6M9 8h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+          <h3>Audit-ready reports</h3>
+          <p>Signed, timestamped reports with methodology notes, exportable as a signed file for your compliance records.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Multi-chain by default</h3>
+          <p>Ethereum, Bitcoin, Solana, Tron, BNB Chain, Polygon, Arbitrum, Base and more, all from one connection.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7a4 4 0 018 0v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+          <h3>Privacy-first design</h3>
+          <p>We read public addresses only. No seed phrases, no private keys, no custody, and no tracking beyond the session.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COVERAGE -->
+  <section class="section" id="coverage">
+    <div class="container coverage-grid">
+      <div>
+        <p class="eyebrow">Coverage</p>
+        <h2>One connection. <em>Every chain</em> that matters.</h2>
+        <p class="section-sub left">Connect once and screen across the networks your counterparties actually use. Coverage is updated as new chains launch.</p>
+        <div class="stat-row">
+          <div class="stat"><strong>180+</strong><span>networks supported</span></div>
+          <div class="stat"><strong>4.2B</strong><span>addresses indexed</span></div>
+          <div class="stat"><strong>99.98%</strong><span>screening uptime</span></div>
+        </div>
+      </div>
+      <div class="chain-grid" aria-label="Supported networks">
+        <div class="chain"><span class="chain-dot" style="--c:#627EEA"></span>Ethereum</div>
+        <div class="chain"><span class="chain-dot" style="--c:#F7931A"></span>Bitcoin</div>
+        <div class="chain"><span class="chain-dot" style="--c:#9945FF"></span>Solana</div>
+        <div class="chain"><span class="chain-dot" style="--c:#FF060A"></span>Tron</div>
+        <div class="chain"><span class="chain-dot" style="--c:#F3BA2F"></span>BNB Chain</div>
+        <div class="chain"><span class="chain-dot" style="--c:#8247E5"></span>Polygon</div>
+        <div class="chain"><span class="chain-dot" style="--c:#28A0F0"></span>Arbitrum</div>
+        <div class="chain"><span class="chain-dot" style="--c:#0052FF"></span>Base</div>
+        <div class="chain"><span class="chain-dot" style="--c:#E84142"></span>Avalanche</div>
+        <div class="chain"><span class="chain-dot" style="--c:#2D9CDB"></span>Optimism</div>
+        <div class="chain"><span class="chain-dot" style="--c:#26A17B"></span>Tether (TRC-20)</div>
+        <div class="chain"><span class="chain-dot" style="--c:#0B3D2E"></span>+ 168 more</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section section-tint" id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Pricing</p>
+        <h2>Simple plans. <em>No per-seat surprises.</em></h2>
+        <p class="section-sub">Start free with wallet screening. Upgrade when you need reports, monitoring or team access.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card">
+          <h3>Starter</h3>
+          <p class="price"><span>$0</span>/month</p>
+          <p class="price-desc">For individuals checking counterparties before a transfer.</p>
+          <ul>
+            <li>10 wallet screens per month</li>
+            <li>Risk score and top findings</li>
+            <li>Ethereum, Bitcoin, Solana, Tron</li>
+            <li>Email support</li>
+          </ul>
+          <button class="btn btn-outline btn-block" type="button" data-connect>Connect wallet</button>
+        </article>
+        <article class="price-card price-featured">
+          <span class="price-tag">Most popular</span>
+          <h3>Pro</h3>
+          <p class="price"><span>$49</span>/month</p>
+          <p class="price-desc">For traders, OTC desks and small compliance teams.</p>
+          <ul>
+            <li>500 wallet screens per month</li>
+            <li>Full exposure tracing, six hops</li>
+            <li>Signed, exportable reports</li>
+            <li>180+ networks</li>
+            <li>Priority support</li>
+          </ul>
+          <button class="btn btn-primary btn-block" type="button" data-connect>Connect wallet</button>
+        </article>
+        <article class="price-card">
+          <h3>Business</h3>
+          <p class="price"><span>Custom</span></p>
+          <p class="price-desc">For exchanges, custodians and regulated institutions.</p>
+          <ul>
+            <li>Unlimited screening and monitoring</li>
+            <li>API and webhook access</li>
+            <li>Team roles and audit logs</li>
+            <li>Custom risk policies</li>
+            <li>Dedicated account manager</li>
+          </ul>
+          <button class="btn btn-outline btn-block" type="button">Talk to sales</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container faq-grid">
+      <div class="faq-intro">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions, <em>answered plainly</em>.</h2>
+        <p class="section-sub left">Still unsure? Reach the team at <a href="mailto:hello@verdant.example">hello@verdant.example</a>.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Does connecting my wallet give Verdant access to my funds?</summary>
+          <p>No. Connecting a wallet only shares your public address. Verdant never requests a transaction, a signature, private keys or seed phrases, and cannot move funds.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What does the risk score mean?</summary>
+          <p>The score runs from 0 to 100. Lower is cleaner. It combines sanctions matches, exposure to mixers and darknet markets, scam reports and counterparty risk. Every score lists the findings behind it.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Which wallets and chains are supported?</summary>
+          <p>Any injected EVM wallet such as MetaMask, Coinbase Wallet, Rabby, Trust Wallet or Brave, plus Phantom and other Solana wallets. We screen 180+ networks including Ethereum, Bitcoin, Solana, Tron and BNB Chain.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is a Verdant report accepted by auditors?</summary>
+          <p>Reports are signed, timestamped and include methodology notes and source references. They are designed to be attached to KYC, KYB and transaction monitoring files. Acceptance depends on your regulator and policy.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you store my data?</summary>
+          <p>We store the public addresses you screen and the reports you generate so you can revisit them. We do not store wallet credentials, and session data is not sold or shared.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="container cta-inner">
+      <div>
+        <h2>Screen your next counterparty <em>before</em> the transfer.</h2>
+        <p>Connect a wallet and get your first report in under a minute.</p>
+      </div>
+      <button class="btn btn-light btn-lg" type="button" data-connect>Connect wallet</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="#top">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M9 17l5 5 9-11" stroke="#0B3D2E" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="brand-name">Verdant</span>
+      </a>
+      <p>Crypto AML screening and wallet risk intelligence for teams that take compliance seriously.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Product</h4>
+      <a href="#how-it-works">How it works</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About</a>
+      <a href="#">Careers</a>
+      <a href="#">Contact</a>
+      <a href="#">Status</a>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="#">Privacy policy</a>
+      <a href="#">Terms of service</a>
+      <a href="#">AML policy</a>
+      <a href="#">Cookie notice</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2025 Verdant Risk Intelligence Ltd. All rights reserved.</p>
+    <p>Verdant is a risk intelligence tool and does not provide legal or investment advice.</p>
+  </div>
+</footer>
+
+<!-- WALLET MODAL -->
+<div class="modal" id="walletModal" role="dialog" aria-modal="true" aria-labelledby="walletTitle" hidden>
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-dialog">
+    <div class="modal-head">
+      <div>
+        <p class="eyebrow">Step 1 of 2</p>
+        <h2 id="walletTitle">Connect a wallet</h2>
+      </div>
+      <button class="modal-close" type="button" aria-label="Close" data-close-modal>&times;</button>
+    </div>
+
+    <div class="modal-body" id="walletChoices">
+      <p class="modal-sub">Choose a wallet to connect. Verdant only reads your public address and never asks for keys or seed phrases.</p>
+      <div class="wallet-list" id="walletList"></div>
+      <p class="modal-note">By connecting you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</p>
+    </div>
+
+    <div class="modal-body modal-state" id="walletConnecting" hidden>
+      <div class="spinner" aria-hidden="true"></div>
+      <h3 id="connectingTitle">Waiting for your wallet</h3>
+      <p id="connectingText">Approve the connection request in your wallet extension to continue.</p>
+      <button class="btn btn-outline btn-block" type="button" id="cancelConnect">Cancel</button>
+    </div>
+
+    <div class="modal-body modal-state" id="walletError" hidden>
+      <div class="state-icon state-error" aria-hidden="true">!</div>
+      <h3 id="errorTitle">We could not connect</h3>
+      <p id="errorText">Something went wrong.</p>
+      <div class="state-actions">
+        <button class="btn btn-primary" type="button" id="retryConnect">Try again</button>
+        <button class="btn btn-outline" type="button" data-close-modal>Close</button>
+      </div>
+    </div>
+
+    <div class="modal-body modal-state" id="walletSuccess" hidden>
+      <div class="state-icon state-ok" aria-hidden="true">✓</div>
+      <h3>Wallet connected</h3>
+      <div class="connected-card">
+        <div class="connected-avatar" id="connectedAvatar">0x</div>
+        <div>
+          <p class="connected-addr" id="connectedAddr">0x0000…0000</p>
+          <p class="connected-meta" id="connectedMeta">Ethereum · MetaMask</p>
+        </div>
+      </div>
+      <p class="modal-sub">Your public address is ready to screen. No transaction was requested.</p>
+      <div class="state-actions">
+        <button class="btn btn-primary btn-block" type="button" id="screenNow">Screen this wallet</button>
+        <button class="btn btn-outline btn-block" type="button" data-close-modal>Done</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SCREENING MODAL -->
+<div class="modal" id="screenModal" role="dialog" aria-modal="true" aria-labelledby="screenTitle" hidden>
+  <div class="modal-backdrop" data-close-screen></div>
+  <div class="modal-dialog modal-wide">
+    <div class="modal-head">
+      <div>
+        <p class="eyebrow">Step 2 of 2</p>
+        <h2 id="screenTitle">Screening report</h2>
+      </div>
+      <button class="modal-close" type="button" aria-label="Close" data-close-screen>&times;</button>
+    </div>
+
+    <div class="modal-body" id="screenLoading">
+      <div class="scan-line"><span></span></div>
+      <p class="scan-title">Screening <b id="scanAddr">0x0000…0000</b></p>
+      <ul class="scan-steps" id="scanSteps">
+        <li data-step="0">Checking sanctions and watchlists</li>
+        <li data-step="1">Tracing exposure to mixers and darknet markets</li>
+        <li data-step="2">Reviewing counterparties and scam reports</li>
+        <li data-step="3">Scoring and signing report</li>
+      </ul>
+    </div>
+
+    <div class="modal-body" id="screenResult" hidden>
+      <div class="result-top">
+        <div class="result-score">
+          <div class="score-ring score-ring-lg" id="resultRing"><span id="resultScore">12</span><small>/100</small></div>
+        </div>
+        <div class="result-summary">
+          <span class="badge" id="resultBadge">Low risk</span>
+          <p class="result-addr" id="resultAddr">0x0000…0000</p>
+          <p class="result-verdict" id="resultVerdict">This wallet shows a clean history across the sources we checked.</p>
+        </div>
+      </div>
+      <ul class="report-checks result-checks" id="resultChecks"></ul>
+      <div class="result-meta">
+        <span id="resultReportId">Report ID VRD-0000-00</span>
+        <span id="resultTime">Signed and timestamped</span>
+      </div>
+      <p class="modal-note">Demo screening uses deterministic sample data. Connect a live data provider to replace it with production results.</p>
+      <div class="state-actions">
+        <button class="btn btn-primary" type="button" id="downloadReport">Download report</button>
+        <button class="btn btn-outline" type="button" data-close-screen>Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
